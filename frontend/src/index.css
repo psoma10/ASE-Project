@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  @apply bg-panel-light text-slate-900 antialiased;
+}
+
+.dark body {
+  @apply bg-panel-dark text-slate-100;
+}
+
+* {
+  scrollbar-width: thin;
+}
