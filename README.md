@@ -11,7 +11,7 @@ Real-Time Invoice Verification, Duplicate Detection and Fraud Risk Intelligence 
 | D. Ikshwak | 2420030036 |
 | G. Harsha Vardhan | 2420030407 |
 
-**Supervisor:** TBD
+**Supervisor:** Rajkumar Patil
 
 ## Abstract
 
